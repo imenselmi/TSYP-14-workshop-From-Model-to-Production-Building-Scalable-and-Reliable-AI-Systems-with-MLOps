@@ -22,7 +22,7 @@ We use **Qwen2.5-1.5B-Instruct**, **vLLM**, **FastAPI**, **Prometheus**, and **G
 
 - **GitHub Repository:** [Code, Notebook, Presentation & Notes](https://github.com/imenselmi/TSYP-14-workshop-From-Model-to-Production-Building-Scalable-and-Reliable-AI-Systems-with-MLOps)
 - **Presentation Slides:** [View Slides](https://docs.google.com/presentation/d/1h07zB5A3h5kAqGKdc-w63sfMfAKkMgUo/edit?usp=sharing)
-- **Workshop Materials:** [Access Resources](https://drive.google.com/file/d/1htMQzxvn4q0ZU6QjFu_zBMiyaetx6PZG/view?usp=sharing)
+- **Workshop Materials notebook:** [Access Resources](https://drive.google.com/file/d/1htMQzxvn4q0ZU6QjFu_zBMiyaetx6PZG/view?usp=sharing)
 - **TSYP 14:** [Official Website](https://tsyp.ieee.tn/)
 
 ## About the Speaker
